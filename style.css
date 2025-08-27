@@ -1,0 +1,279 @@
+/* ================================
+   RESET GERAL
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #000000;
+  color: #f8f8f8;
+  line-height: 1.6;
+}
+
+/* ================================
+   CONTAINER PADRÃO
+================================ */
+.container {
+  width: 100%;
+}
+
+/* ================================
+   CABEÇALHO (HEADER)
+================================ */
+header {
+  background-color: #ffffff;
+  color: #000000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.logo img {
+  height: 50px;
+  margin-left: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin-right: 10px;
+}
+
+nav ul li a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff0000;
+}
+
+/* ================================
+   HERO COM VÍDEO DE FUNDO
+================================ */
+.container-hero {
+  width: 100%;
+  height: calc(100vh - 60px);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+@media (max-width: 500px) {
+  .container-hero {
+    width: 100%;
+  }
+}
+
+.video-hero {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  z-index: 0;
+}
+
+/* ================================
+   HISTÓRIA
+================================ */
+.container-historia-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  margin-top: 200px;
+  margin-left: 700px;
+  width: 750px;
+  padding: 15px;
+  background-color: #111111;
+  border-radius: 10px;
+}
+
+.container-historia-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ff0000;
+  text-align: left;
+}
+
+.container-historia-content p {
+  width: 700px;
+}
+
+@media (max-width: 1160px) {
+  .container-historia-content {
+    margin: 50px auto 0 auto; /* centraliza horizontal */
+    justify-content: center;
+    width: 90%;              /* adapta largura */
+  }
+
+  .container-historia-content h2,
+  .container-historia-content p {
+    text-align: center;
+    width: auto;
+    line-height: 1.6rem;
+    margin: 0 auto;
+  }
+}
+
+/* ================================
+   SEÇÃO ÁLBUNS
+================================ */
+#albuns {
+  padding: 60px 0;
+}
+
+#albuns h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #ff0000;
+}
+
+.grid-albuns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+@media (max-width: 700px) {
+  .grid-albuns {
+    grid-template-columns: repeat(2, 1fr);
+    text-align: center;
+  }
+}
+
+.album {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.album img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.album h3 {
+  font-size: 18px;
+}
+
+.album:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+/* ================================
+   LINHA DO TEMPO (HISTÓRIA)
+================================ */
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #ff0000;
+  text-align: center;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.timeline .card {
+  background: #191818;
+  padding: 15px;
+  border-left: 4px solid #ff0000;
+  border-radius: 4px;
+}
+
+.timeline .card strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* ================================
+   AGENDA DE SHOWS
+================================ */
+.agenda {
+  margin-top: 60px;
+}
+
+.agenda h2 {
+  text-align: center;
+  color: #ff0000;
+}
+
+.lista-shows {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.show {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #191818;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.show .data {
+  font-weight: bold;
+  color: #ff0000;
+}
+
+.show .info h3 {
+  margin: 0;
+}
+
+.botaoingresso {
+  background: #ff0000;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.botaoingresso:hover {
+  background: #cc0000;
+}
+
+/* ================================
+   RODAPÉ
+================================ */
+footer {
+  background: #111;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 40px;
+}
